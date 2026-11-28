@@ -1,3 +1,10 @@
+// Vercel Web Analytics: page views only, served from this site's own /_vercel path.
+(function () {
+  if (window.va) return;
+  window.va = function () { (window.vaq = window.vaq || []).push(arguments); };
+  var s = document.createElement('script'); s.defer = true; s.src = '/_vercel/insights/script.js';
+  document.head.appendChild(s);
+})();
 // Shared site chrome for all 5 course pages: top nav bar, dark/light toggle,
 // left-sidebar hide/unhide. Theme is applied earlier by an inline snippet in
 // <head> (to avoid a flash of the wrong theme); this file just builds the UI.
